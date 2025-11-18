@@ -1,0 +1,8 @@
+echo "# Arif-Amir" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M Testing
+git remote add origin https://github.com/Wanarif2911/Arif-Amir.git
+git push -u origin main
+git push test
